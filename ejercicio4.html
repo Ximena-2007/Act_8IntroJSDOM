@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 4</title>
+    <script>
+        function cambiarFondo() {
+            const secciones = document.querySelectorAll('section');
+            secciones.forEach(seccion => {
+                seccion.style.backgroundColor = 'green';
+            });
+        }
+
+    </script>
+</head>
+<body>
+     <nav>
+            <a href="index.html" class="btn-volver" > Volver al menú</a>
+        </nav>
+    <h1>Ejercicio 4</h1>
+    <hr>
+    <section>
+            <h3>Sección 1</h3>
+            <p>Contenido de la primera sección.</p>
+        </section>
+        
+        <section>
+            <h3>Sección 2</h3>
+            <p>Contenido de la segunda sección.</p>
+        </section>
+        
+        <section>
+            <h3>Sección 3</h3>
+            <p>Contenido de la tercera sección.</p>
+        </section>
+        <input type="button" class="btn-ejecutar" value="Cambiar Fondo" onclick="cambiarFondo()">
+        
+</body>
+</html>

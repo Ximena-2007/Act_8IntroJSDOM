@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 1</title>
+
+    <script>
+        function cambiarTexto(){
+           document.getElementById('texto').innerHTML="Texto modificado"; 
+        }
+    </script>
+</head>
+<body>
+       <nav>
+            <a href="index.html" class="btn-volver" > Volver al menú</a>
+        </nav>
+    <main class="m-5">
+        <h1 class="text-center m-5">Ejercicio 1</h1>
+    <hr>
+    <p >Crea un encabezado h1-h6 con el texto “Página original”
+         y un botón que, al hacer clic, cambie el texto a uno de tu preferencia.</p>
+         <h3 id="texto">Página original</h3>
+         <input type="button" value="Cambiar texto" onclick="cambiarTexto()">
+    </main>
+    
+</body>
+</html>

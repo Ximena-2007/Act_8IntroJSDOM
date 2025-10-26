@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 3</title>
+    <script>
+        function mostrarOcultar(){
+        var texto;
+        var img; //let:para crear variables
+        if(document.querySelector('#btn').value=='Mostrar'){
+        //true
+        img='images/ej3.png';
+        texto='ocultar'
+        }else{
+        //false
+        img='images/blanco.png';
+        texto='Mostrar'
+        }
+        document.getElementById('imagen').src=img;
+        document.getElementById('btn').value=texto
+        }
+    </script>
+</head>
+<body>
+     <nav>
+            <a href="index.html" class="btn-volver" > Volver al menú</a>
+        </nav>
+    <h1>Ejercicio 3</h1>
+    <hr>
+        <img id="imagen" src="images/blanco.png" alt="">
+        <br>
+        <input id="btn"  type="button" value="Mostrar" onclick="mostrarOcultar()">
+        
+        
+    </main>
+
+    
+</body>
+</html>
